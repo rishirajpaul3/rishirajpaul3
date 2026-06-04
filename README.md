@@ -1,18 +1,23 @@
-# Hey, I'm Rishiraj
+# Rishiraj Paul — GTM Engineer
 
-GTM engineer and founder. I build AI-powered sales tools — from outbound dashboards to account intelligence engines.
+Open to work · UK · India · Remote
 
-## What I ship
+I build AI-powered revenue systems. Outbound infrastructure, CRM automation, lead enrichment pipelines, and sales co-pilots that run in production.
 
-| Project | What it does |
-|---------|-------------|
-| [OutreachOS](https://github.com/rishirajpaul3/outreachos) | Unified outbound dashboard — Smartlead email + HeyReach LinkedIn in one view, with AI-powered insights |
-| [PipelineAI](https://github.com/rishirajpaul3/pipeline-ai) | CSV → full outreach pipeline: AI lead scoring, research, outreach drafts, and discovery call scripts |
-| [DeepAccount](https://github.com/rishirajpaul3/deepaccount) | Paste a URL + your ICP → fit score, buyer profiles, and a cold opener in seconds |
-| [GTM Daily](https://github.com/rishirajpaul3/gtm-daily) | Daily GTM intelligence from Reddit + HackerNews, powered by Claude AI |
-| [GTM Job Hunter](https://github.com/rishirajpaul3/gtm-job-hunter) | Scrapes Greenhouse, Lever, Ashby, Wellfound, Otta for GTM engineering roles not listed on LinkedIn |
+→ [rishirajpaul.com](https://rishirajpaul.com)  
+→ [GTM Portfolio](https://app.notion.com/p/Rishiraj-Paul-GTM-E-Portfolio-32e4fc4568a980df833eea7faf5a6087)
+
+## What I've shipped
+
+| Project | What it does | Live |
+|---------|-------------|------|
+| [NoteAI](https://github.com/rishirajpaul3/noteai) | AI sales co-pilot — transcribes calls, extracts BANT, pushes to HubSpot | [↗](https://web-nine-kappa-82.vercel.app) |
+| [OutreachOS](https://github.com/rishirajpaul3/outreachos) | Unified outbound dashboard — Smartlead + HeyReach in one view | [↗](https://outreachos.vercel.app) |
+| [PipelineAI](https://github.com/rishirajpaul3/pipeline-ai) | CSV → full outreach pipeline with AI lead scoring and email drafts | [↗](https://pipeline-ai-five.vercel.app) |
+| [DeepAccount](https://github.com/rishirajpaul3/deepaccount) | Paste a URL + ICP → fit score, buyer profiles, cold opener | [↗](https://deepaccount.vercel.app) |
+| [AI Hiring Platform](https://github.com/rishirajpaul3/AI-hiring-platform) | Two agents match job seekers and employers, make introductions | [↗](https://raj-prachi.vercel.app) |
+| [GTM Job Hunter](https://github.com/rishirajpaul3/gtm-job-hunter) | Scrapes Greenhouse, Lever, Ashby, Wellfound for GTM roles | — |
 
 ## Stack
 
-`Claude API` · `FastAPI` · `Next.js` · `React` · `PostgreSQL` · `Railway` · `Vercel`
-
+\`Claude API\` · \`FastAPI\` · \`Next.js\` · \`React\` · \`PostgreSQL\` · \`Railway\` · \`Vercel\`
